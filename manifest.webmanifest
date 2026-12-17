@@ -1,0 +1,22 @@
+{
+ "name": "ලංකාවේ සංචාරක ස්ථාන 1,500",
+ "short_name": "සංචාරක ස්ථාන",
+ "lang": "si",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0e2c1e",
+ "theme_color": "#0e2c1e",
+ "icons": [
+  {
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

@@ -1,29 +1,54 @@
-# ලංකාවේ සංචාරක ස්ථාන — GitHub එකේ නොමිලේ දාන්න
+# ලංකාවේ සංචාරක ස්ථාන 1,500 — අලුත් පිටපත
 
-නිර්මාණය: SADEESHA DILSHAN · dsadeesha395@gmail.com
+නිර්මාණය: **SADEESHA DILSHAN** · dsadeesha395@gmail.com
 
-## ඇයි මේ zip එක?
-කලින් ගොනුව 90 MB ක් ලොකුයි. ඡායාරූප ඔක්කොම එක ගොනුව ඇතුළේ තිබුණු නිසා
-GitHub වෙබ් අඩවියෙන් upload කරන්න බැහැ (එක ගොනුවකට 25 MB සීමාවක් තියෙනවා),
-අමුත්තන්ට පිටුව අරින්නත් ගොඩක් වෙලා යනවා.
+මේක දුරකථනයට හොඳින් ගැළපෙන අලුත් පිටපතයි. ස්ථාන 1,500ම, හෝටල් හා නවාතැන් 4,262ම,
+සිංහල / English / தமிழ் භාෂා තුනම තියෙනවා.
 
-මේ zip එකේ:
-- `index.html` — පිටුවම (0.6 MB විතර)
-- `assets/places/` — ඡායාරූප වෙන වෙනම, සැහැල්ලු කරලා
-- පිටුව අරිනකොට පේන ඡායාරූප විතරයි load වෙන්නේ, ඒ නිසා ඉක්මන්
+ඡායාරූප: ස්ථාන 1,500න් **596කට** ඒ ස්ථානයේම තහවුරු කළ සැබෑ ඡායාරූප තියෙනවා.
+ඉතිරි **904ට** තහවුරු කළ ඡායාරූපයක් හමු වුණේ නැති නිසා "ඡායාරූපය තවම නැත" කියලා
+ඇත්ත විදියටම පෙන්වනවා. වෙනත් තැනක ඡායාරූපයක් දාලා නැහැ.
 
-## දාන විදිය (ඊයේ NEXORA එකට කළා වගේමයි)
-1. මේ zip එක unzip කරන්න.
-2. GitHub එකේ අලුත් repository එකක් හදන්න: නම `sri-lanka-tourist-places`, **Public** තෝරන්න.
-   (නොමිලේ GitHub Pages ලැබෙන්නේ Public repository එකකට විතරයි.)
-3. GitHub Desktop එකෙන් ඒ repository එක clone කරන්න.
-4. Unzip කරපු folder එක ඇතුළේ තියෙන `index.html` එකයි `assets` folder එකයි
-   clone කරපු folder එක ඇතුළට copy කරන්න.
-5. GitHub Desktop එකේ Summary එකට `First version` ලියලා **Commit to main**, ඊට පස්සේ **Push origin**.
-6. GitHub වෙබ් අඩවියේ repository එකට ගිහින් **Settings → Pages** යන්න.
-7. Branch එකට **main**, folder එකට **/ (root)** තෝරලා **Save** කරන්න.
-8. විනාඩි කීපයකින් link එක හැදෙනවා:
-   `https://<ඔබේ-github-නම>.github.io/sri-lanka-tourist-places/`
+## මේ zip එක ඇතුළේ
 
-## පස්සේ update කරන්න
-ගොනු වෙනස් කරලා GitHub Desktop එකෙන් Commit + Push කරන්න. පිටුව ඉබේම අලුත් වෙනවා.
+- `index.html` — පිටුවම (සැහැල්ලු ගොනුවක්)
+- `assets` — ඡායාරූප සියල්ලම
+- `manifest.webmanifest` සහ `sw.js` — දුරකථනයේ app එකක් වගේ දාගන්න (PWA)
+- `README-SINHALA.md` — මේ විස්තරය
+
+## ඔබේ GitHub පිටපත අලුත් කරන හැටි (පියවරෙන් පියවර)
+
+1. මේ zip ගොනුව unzip කරන්න (දකුණු click → Extract All).
+2. GitHub Desktop අරින්න. ඔබේ `sri-lanka-tourist-places` repository එක තෝරන්න.
+3. Repository → Show in Explorer (හෝ Finder) ඔබා ඒ ෆෝල්ඩරය අරින්න.
+4. පරණ `index.html` එකයි පරණ `assets` ෆෝල්ඩරයයි මකා දාන්න.
+   (ඡායාරූප ගොනු නම් වෙනස් වෙලා තියෙන නිසා `assets` එක සම්පූර්ණයෙන්ම අලුතින් දාන්න ඕනේ.)
+5. Unzip කරපු ෆෝල්ඩරයෙන් `index.html`, `assets`, `manifest.webmanifest`, `sw.js`
+   කියන හතරම ඒ ෆෝල්ඩරයට copy කරන්න.
+6. GitHub Desktop එකට ආපහු ගිහින්, පහළ වම් පැත්තේ Summary එකට
+   `phone friendly update` කියලා ලියලා **Commit to main** ඔබන්න.
+7. උඩ තියෙන **Push origin** ඔබන්න.
+8. විනාඩි කිහිපයකින් ඔබේ GitHub Pages link එකේ අලුත් පිටුව පෙනෙනවා.
+
+## තවම GitHub එකට දාලා නැත්නම්
+
+1. GitHub එකේ `sri-lanka-tourist-places` කියලා අලුත් **public** repository එකක් හදන්න.
+2. GitHub Desktop එකෙන් ඒක ඔබේ පරිගණකයට clone කරන්න.
+3. උඩ 5 වැනි පියවරේ ගොනු හතර ඒ ෆෝල්ඩරයට copy කරලා Commit + Push කරන්න.
+4. GitHub එකේ repository එකේ Settings → Pages → Branch: `main`, folder: `/ (root)` → Save.
+5. ටික වෙලාවකින් `https://<ඔබේ-නම>.github.io/sri-lanka-tourist-places/` link එක හැදෙනවා.
+
+## දුරකථනයේ app එකක් වගේ දාගන්න
+
+GitHub Pages link එක දුරකථනයේ Chrome එකෙන් අරින්න. Menu (තීරු තුන) →
+"Add to Home screen" / "Install app" ඔබන්න. එතකොට මුල් තිරයේ icon එකක් හැදෙනවා.
+බලපු ඡායාරූප දුරකථනයේ සුරකෙන නිසා, පස්සේ internet නැතුවත් පිටුව අරින්න පුළුවන්.
+(ඡායාරූප සියල්ලම එකවර බාගන්නේ නැහැ — බලන ඒවා විතරයි සුරකෙන්නේ.)
+
+## දැනගත යුතු දේ
+
+- ගමන් ලැයිස්තුව තියෙන්නේ පිටුව ඇරලා තියෙන වෙලාවට විතරයි. පිටුව වැහුවොත් ඒක නැති වෙනවා,
+  ඒ නිසා ගමන් සැලසුම "බාගන්න" ඔබලා සුරකගන්න.
+- "මට ළඟම තැන්" වැඩ කරන්නේ ඔබ ඒ බොත්තම ඔබා පිහිටීමට අවසර දුන්නොත් විතරයි.
+  පෙන්වන්නේ සෘජු දුරයි, පාරේ දුර නොවේ.
+- හෝටල් මිල ගණන් මෙහි නැහැ — හෝටලයෙන්ම තහවුරු කර ගන්න.
